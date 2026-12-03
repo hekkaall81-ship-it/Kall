@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ikon hitam: cincin + titik rekam -->
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M54,32 a22,22 0 1,0 0,44 a22,22 0 1,0 0,-44 z M54,36.5 a17.5,17.5 0 1,0 0,35 a17.5,17.5 0 1,0 0,-35 z M54,43 a11,11 0 1,0 0,22 a11,11 0 1,0 0,-22 z" />
+</vector>
